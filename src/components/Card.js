@@ -11,7 +11,7 @@ export default function Card({id,title,image,instructor,url}) {
             </p>
 
             <a href={url} className='btn btn-outline btn-secondary rounded-0' >
-                Ir al sitio web
+               Ir al Cruso...
             </a>
 
         </div>

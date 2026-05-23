@@ -9,22 +9,22 @@ const cards = [
         id:1,
         title:'JavaScript',
         image: image1,
-        instructor: 'Beto Ramirez',
-        url: 'http://www.google.com'        
+        instructor: 'Samuel Razo',
+        url: 'https://www.freecodecamp.org/learn/javascript-v9/'        
     },
     {
         id:2,
         title:'Nginx',
         image: image2,
         instructor:'Angela Rios',
-        url: 'http://www.google.com'
+        url: 'https://www.freecodecamp.org/learn/front-end-development-libraries-v9/'
     },
     {
         id:3,
         title:'Python',
         image: image3,
-        instructor: 'Lucas Hernandez',
-        url: 'http://www.google.com'
+        instructor: 'Jose Jair',
+        url: 'https://www.freecodecamp.org/learn/python-v9/'
     }
 ]
 
